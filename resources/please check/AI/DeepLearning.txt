@@ -1,0 +1,21 @@
+Các loại mạng nơ-ron khác nhau:
+MLP (Mạng nơ-ron đa lớp – Multi-Layer Perceptron)
+CNN (Convolutional Neural Networks – dùng cho ảnh, video)
+RNN / LSTM / GRU (dùng cho dữ liệu tuần tự như văn bản, âm thanh)
+Transformer (nền tảng của hầu hết mô hình ngôn ngữ hiện đại như GPT, BERT)
+GAN (Generative Adversarial Networks – tạo dữ liệu giả)
+Autoencoder, VAE, Graph Neural Networks, v.v.
+
+Các thành phần cốt lõi bên trong mạng:
+Neuron (nơ-ron): đơn vị tính toán cơ bản.
+Weight (trọng số) và Bias (độ lệch): các tham số được học.
+Activation function (hàm kích hoạt): ReLU, Sigmoid, Tanh, Swish…
+Loss function (hàm mất mát): đo độ sai lệch.
+Optimizer (trình tối ưu): Adam, SGD, RMSProp… dùng để cập nhật trọng số.
+Backpropagation (lan truyền ngược): thuật toán học chính.
+
+Kỹ thuật hỗ trợ:
+Regularization (Dropout, BatchNorm, Weight Decay…)
+Attention mechanism (cơ chế chú ý – nền tảng của Transformer)
+Embedding layers (biểu diễn từ, hình ảnh dưới dạng vector)
+

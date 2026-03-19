@@ -1,0 +1,19 @@
+1. Thiết kế kiến trúc mạng
+→ Làm bởi: Nhà nghiên cứu / kỹ sư AI
+→ Đầu ra: Mã code định nghĩa mô hình (Python class, config JSON…)
+→ Ví dụ: Viết class Transformer hoặc TRM_CNN trong PyTorch
+→ Không có trọng số — chỉ là bản thiết kế.
+
+2. Huấn luyện (Training)
+→ Dùng: Kiến trúc đã thiết kế + dữ liệu
+→ Mục tiêu: Tìm trọng số phù hợp để mô hình giải được bài toán
+→ Đầu ra: File model = trọng số đã học (.pt, .bin, .gguf…) + metadata
+→ Lưu ý: Kiến trúc không thay đổi trong quá trình này — chỉ cập nhật trọng số.
+
+3. Triển khai & Suy luận (Inference)
+→ Gồm 2 phần con:
+ a. Tải mô hình: Dùng kiến trúc (code) + trọng số (file) → khôi phục mô hình trong RAM
+ b. Inference engine: Phần mềm điều khiển cách mô hình được gọi, xử lý input/output, streaming, tối ưu…
+→ Đầu ra: Dự đoán (text, ảnh, số…) trả về cho người dùng.
+
+

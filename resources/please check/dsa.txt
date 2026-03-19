@@ -1,0 +1,128 @@
+# algo.txt — 100 KỸ THUẬT & THUẬT TOÁN LẬP TRÌNH CỐT LÕI
+
+## I. KỸ THUẬT THIẾT KẾ THUẬT TOÁN
+1. Đệ quy (Recursion)
+2. Quay lui (Backtracking)
+3. Tham lam (Greedy Algorithms)
+4. Chia để trị (Divide and Conquer)
+5. Quy hoạch động (Dynamic Programming – DP)
+6. Quy hoạch động trạng thái (State DP)
+7. Quy hoạch động trên cây (Tree DP)
+8. Quy hoạch động bitmask (Bitmask DP)
+9. Quy hoạch động tối ưu hóa (Convex Hull Trick, Knuth Optimization, v.v.)
+10. Lập trình tuyến tính (Linear Programming – trong bài toán tối ưu)
+
+
+## II. CẤU TRÚC DỮ LIỆU HỖ TRỢ THUẬT TOÁN
+11. Mảng (Array)
+12. Danh sách liên kết (Linked List)
+13. Ngăn xếp (Stack)
+14. Hàng đợi (Queue)
+15. Hàng đợi ưu tiên (Priority Queue / Heap)
+16. Cây nhị phân (Binary Tree)
+17. Cây tìm kiếm nhị phân (BST)
+18. Trie (Prefix Tree)
+19. Disjoint Set Union (DSU / Union-Find)
+20. Segment Tree
+21. Fenwick Tree (Binary Indexed Tree)
+22. Sparse Table
+23. Suffix Array
+24. Suffix Automaton
+25. Bảng băm (Hash Table / Dictionary)
+26. Deque (Double-ended Queue)
+
+## III. THUẬT TOÁN TÌM KIẾM & DUYỆT
+27. Tìm kiếm tuyến tính (Linear Search)
+28. Tìm kiếm nhị phân (Binary Search)
+29. Tìm kiếm nhị phân trên đáp án (Binary Search on Answer)
+30. Duyệt theo chiều sâu (DFS – Depth First Search)
+31. Duyệt theo chiều rộng (BFS – Breadth First Search)
+32. Duyệt theo mức (Level-order Traversal)
+33. Tìm kiếm theo chiều sâu có giới hạn (Iterative Deepening DFS)
+34. Tìm kiếm ưu tiên theo giá trị (Best-First Search)
+35. A* Search
+36. Bidirectional Search
+
+## IV. THUẬT TOÁN ĐỒ THỊ
+37. Floyd-Warshall (All-pairs shortest path)
+38. Dijkstra (Shortest path – trọng số không âm)
+39. Bellman-Ford (Shortest path – có trọng số âm)
+40. SPFA (Shortest Path Faster Algorithm)
+41. Kruskal (Minimum Spanning Tree)
+42. Prim (Minimum Spanning Tree)
+43. Sắp xếp tô-pô (Topological Sort)
+44. Tarjan (Strongly Connected Components)
+45. Kosaraju (SCC)
+46. Đường đi Euler (Eulerian Path/Circuit)
+47. Đường đi Hamilton (Hamiltonian Path)
+48. Ghép cặp hai phía (Bipartite Matching – Hopcroft-Karp)
+49. Luồng cực đại – lát cắt cực tiểu (Max Flow – Min Cut: Ford-Fulkerson, Edmonds-Karp, Dinic)
+50. Điểm khớp & cầu (Articulation Points & Bridges)
+51. Đường kính cây (Tree Diameter)
+
+## V. XỬ LÝ CHUỖI
+52. KMP (Knuth-Morris-Pratt – tìm chuỗi con)
+53. Rabin-Karp (Rolling Hash)
+54. Z-Algorithm
+55. Manacher (Tìm chuỗi đối xứng dài nhất)
+56. Suffix Array (đã liệt kê, dùng lại)
+57. Suffix Automaton (đã liệt kê, dùng lại)
+58. Băm chuỗi (String Hashing)
+59. Trie cho từ điển
+60. Aho-Corasick (Tìm nhiều mẫu đồng thời)
+61. Khoảng cách chỉnh sửa (Edit Distance / Levenshtein Distance)
+
+## VI. TOÁN & SỐ HỌC
+62. Euclid mở rộng (Extended GCD)
+63. Nghịch đảo modulo (Modular Inverse)
+64. Phân tích thừa số nguyên tố (Prime Factorization)
+65. Sàng Eratosthenes (Sieve of Eratosthenes)
+66. Miller-Rabin (Kiểm tra số nguyên tố xác suất)
+67. Lũy thừa nhanh (Fast Exponentiation)
+68. Định lý số dư Trung Hoa (Chinese Remainder Theorem)
+69. Tổ hợp (Combinatorics: C(n,k), Pascal Triangle)
+70. Nguyên lý bù trừ (Inclusion-Exclusion Principle)
+71. Quan hệ truy hồi (Recurrence Relations)
+
+## VII. KỸ THUẬT TỐI ƯU & XỬ LÝ DỮ LIỆU LỚN
+72. Cửa sổ trượt (Sliding Window)
+73. Hai con trỏ (Two Pointers)
+74. Tổng tiền tố (Prefix Sum)
+75. Mảng hiệu (Difference Array)
+76. Nén tọa độ (Coordinate Compression)
+77. Mo’s Algorithm (Xử lý truy vấn offline)
+78. Xử lý offline (Offline Query Processing)
+79. Xử lý theo lô (Batch Processing)
+80. Lazy Propagation (trong Segment Tree)
+81. Heavy-Light Decomposition (HLD)
+
+## VIII. KỸ THUẬT NGẪU NHIÊN & XẤP XỈ
+82. Thuật toán ngẫu nhiên (Randomized Algorithms)
+83. Phương pháp Monte Carlo
+84. Thuật toán Las Vegas
+85. Giả lập luyện kim (Simulated Annealing)
+86. Giải thuật di truyền (Genetic Algorithms)
+87. Thuật toán xấp xỉ (Approximation Algorithms)
+88. Cấu trúc dữ liệu xác suất (Bloom Filter, Count-Min Sketch)
+
+## IX. KỸ THUẬT LẬP TRÌNH THỰC TIỄN
+89. Ghi nhớ (Memoization)
+90. Lập bảng (Tabulation – DP bottom-up)
+91. Tối ưu đệ quy đuôi (Tail Recursion Optimization)
+92. Duyệt sâu dần (Iterative Deepening)
+93. Cắt tỉa (Pruning trong backtracking)
+94. Branch and Bound
+95. Meet-in-the-Middle
+96. Thao tác bit (Bit Manipulation: XOR tricks, bitmask)
+97. Mã Gray (Gray Code)
+98. Nhập/xuất nhanh (Fast I/O – cho competitive programming)
+99. Gỡ lỗi có hệ thống (Debugging via structured logging)
+100. Bất biến vòng lặp & Chứng minh tính đúng đắn (Loop Invariant & Proof of Correctness)
+
+## GHI CHÚ:
+- Các kỹ thuật từ 1–10 là nền tảng tư duy thuật toán.
+- Cấu trúc dữ liệu (11–26) là công cụ triển khai hiệu quả.
+- Kỹ thuật như Sliding Window, Two Pointers, Prefix Sum thường xuất hiện trong phỏng vấn.
+- DP, Backtracking, Graph là trọng tâm trong thi đấu & FAANG interviews.
+- Bit Manipulation & Fast I/O quan trọng trong lập trình thi đấu.
+- Luôn kết hợp lý thuyết với thực hành (LeetCode, Codeforces, AtCoder).

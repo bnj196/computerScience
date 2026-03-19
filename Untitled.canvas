@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"be5b63bb6d65fb78","x":-187,"y":-245,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Network/Layers/Presentation/_category_.json"},
+		{"id":"1a36b8a36861d94a","x":258,"y":-245,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Network/Layers/Application.md"},
+		{"id":"fc7334c4e191ed87","x":703,"y":-245,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Architecture/bitwwise.md"},
+		{"id":"86ca5196bcfc123a","x":1148,"y":-245,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Architecture/cheatsheet_arch.md"},
+		{"id":"b1d74f93077f5304","x":1593,"y":-245,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Architecture/Computer Architecture.md"},
+		{"id":"8cab030206a7423b","x":2038,"y":-245,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Graphics/Computer Graphics.md"},
+		{"id":"d70596c14a3d6dd8","x":2483,"y":-245,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Network/Computer Network.md"},
+		{"id":"d196e735c0ce3236","x":2928,"y":-245,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Architecture/Core.md"},
+		{"id":"42d711a779aab3d7","x":3373,"y":-245,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Network/Layers/Data link.md"},
+		{"id":"4a02594c315b147a","x":3818,"y":-245,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Architecture/ISA.md"},
+		{"id":"3d98053c65dcf781","x":-187,"y":200,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Network/Layers/Networks.md"},
+		{"id":"c37144ddbd578f83","x":258,"y":200,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Network/OSI models.md"},
+		{"id":"1c8e2ac8e383d022","x":703,"y":200,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Network/Layers/Physical.md"},
+		{"id":"018e035c91b65009","x":1148,"y":200,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Network/pluginNet.md"},
+		{"id":"81e573761aa7c2a8","x":1593,"y":200,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Network/Layers/Presentation/Presentation.md"},
+		{"id":"45941638810be3ad","x":2038,"y":200,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Network/Layers/Session.md"},
+		{"id":"ce49caf025e20b61","x":2483,"y":200,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Network/Layers/Transport.md"},
+		{"id":"f101bf807a3b89ba","x":2928,"y":200,"width":400,"height":400,"type":"file","file":"computerScience/00_Computer Fundamentals/Computer Network/Layers/Presentation/ZTA_AAA.md"}
+	],
+	"edges":[]
+}

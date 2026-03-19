@@ -1,0 +1,419 @@
+# HỆ THỐNG HỌC TẬP THỰC CHIẾN CHO SINH VIÊN CNTT
+# Mục tiêu: TỰ LÀM ĐƯỢC DỰ ÁN THẬT — KHÔNG LÝ THUYẾT SUÔNG
+
+# ───────────────────────────────────────
+# GIAI ĐOẠN 1: XỬ LÝ DỮ LIỆU QUY MÔ LỚN
+# ───────────────────────────────────────
+1. Big Data (Thực chiến)
+   → Học HDFS + Spark để lưu trữ & xử lý dữ liệu từ GB → TB
+   → Dùng PySpark để làm sạch, trích xuất đặc trưng từ log, hành vi user
+   → Kết nối dữ liệu vào pipeline ML/DL
+
+2. Semantic Web (Ứng dụng thực tế)
+   → Biết cách tổ chức dữ liệu có cấu trúc (RDF, JSON-LD)
+   → Dùng để xây dựng knowledge graph cho chatbot hoặc hệ thống đề xuất
+   → Không cần học ontology sâu — chỉ cần biết cách truy vấn SPARQL cơ bản
+
+# ───────────────────────────────────────
+# GIAI ĐOẠN 2: MÔ HÌNH HỌC MÁY & HỌC SÂU
+# ───────────────────────────────────────
+3. Machine Learning (ML)
+   → Dùng scikit-learn để train model trên dữ liệu bảng
+   → Làm được: phân loại khách hàng, dự báo doanh số, phát hiện gian lận
+   → Biết đánh giá model: precision, recall, cross-validation
+
+4. Deep Learning (DL)
+   → Dùng PyTorch để xây dựng mạng nơ-ron từ đầu
+   → Tự huấn luyện MLP, CNN, RNN trên dữ liệu thật
+   → Biết cách chống overfit: dropout, batch norm, early stopping
+
+# ───────────────────────────────────────
+# GIAI ĐOẠN 3: ỨNG DỤNG TRÍ TUỆ NHÂN TẠO
+# ───────────────────────────────────────
+5. Computer Vision (CV)
+   → Dùng OpenCV + YOLO để phát hiện đối tượng trong ảnh/video
+   → Xây dựng hệ thống: đếm người, nhận diện biển số, kiểm tra PPE
+   → Fine-tune model pretrained (ResNet, EfficientNet) cho dataset riêng
+
+6. Natural Language Processing (NLP)
+   → Tiền xử lý văn bản: tách từ, chuẩn hóa, vector hóa
+   → Dùng Hugging Face để fine-tune PhoBERT/BERT cho tiếng Việt
+   → Làm được: phân loại cảm xúc, trích xuất thông tin, chatbot
+
+7. Large Language Models (LLMs)
+   → Gọi API ChatGPT/Gemini để xây dựng ứng dụng
+   → Dùng embedding + vector DB để làm RAG (hỏi đáp trên tài liệu riêng)
+   → Không cần train LLM — chỉ cần biết cách kết nối & điều khiển
+
+8. Prompt Engineering
+   → Viết prompt hiệu quả để LLM trả lời chính xác
+   → Tự động hóa prompt với few-shot, chain-of-thought
+   → Dùng trong hệ thống hỗ trợ, tạo nội dung, phân tích văn bản
+
+# ───────────────────────────────────────
+# GIAI ĐOẠN 4: TRIỂN KHAI & GIÁM SÁT
+# ───────────────────────────────────────
+9. MLOps (Thực chiến)
+   → Lưu/truy xuất model: torch.save(), ONNX, MLflow
+   → Deploy đơn giản: FastAPI + Docker (hoặc Streamlit cho demo)
+   → Giám sát: phát hiện data drift, retrain tự động khi cần
+   → Không cần Kubernetes — chỉ cần biết cách đưa model ra server
+
+# ───────────────────────────────────────
+# KẾT QUẢ CUỐI CÙNG:
+# ───────────────────────────────────────
+Sinh viên có thể TỰ:
+- Thu thập dữ liệu từ web/log/camera
+- Xử lý dữ liệu lớn bằng Spark
+- Train model ML/DL bằng Python
+- Xây dựng ứng dụng CV/NLP/LLM
+- Deploy và giám sát hệ thống thật
+
+
+### MACHINE LEARNING#####################################
+Ứng dụng tiêu biểu của học máy
+Dữ liệu, phương pháp học và mô hình học máy
+Trích chọn và lựa chọn các đặc trưng
+Mô hình học có giám sát và không giám sát
+Tóm tắt lý thuyết toán học về học máy
+
+Học máy với ngôn ngữ lập trình Python, Matlab
+Giới thiệu ngôn ngữ
+Giới thiệu các thư viện hỗ trợ học máy
+Thực hiện cài đặt bài toán học máy
+
+Học có giám sát (Suppervised Learning)
+Giới thiệu
+Phân loại (Classification)
+K-Nearest Neighbour
+Decision Trees
+Support Vector Machines
+Artificial Neural Network Algorithm
+Hồi quy (Regression)
+Linear Regression
+Non-linear Regression
+Model evaluation methods
+
+Học không giám sát (Unsuppervised Learning)
+Giới thiệu
+Similarity and Similarity Measures
+K-Means Clustering
+Hierarchical Clustering
+Density-Based Clustering
+
+Các phương pháp học nâng cao
+Học bán giám sát (Semi-Supervised Learning)
+Học củng cố (Reinforcement Learning)
+Học sâu (Deep learning)
+
+Xây dựng các ứng dụng học máy điển hình
+Bài toán dò tìm và định danh khuôn mặt (Face detection and recognition)
+Bài toán nhận dạng chữ viết tay (Optical Character Recognition)
+Bài toán phân loại văn bản (Text Classification)
+Bài toán nhận diện bảng số xe (License Plate Recognition System)
+
+#### HỌC SÂU (DEEP LEARNING)#################################################
+
+Triển khai Perceptron trong Python
+So sánh Deep Learning với các phương pháp học máy khác
+
+Sử dụng Tensor với PyTorch
+Giới thiệu PyTorch
+Tensor
+Đại số tuyến tính
+Gỡ lỗi mã nguồn
+Cài đặt lại Perceptron với Tensor
+Đồ thị tính toán
+
+Huấn luyện mô hình trong PyTorch
+Sử dụng Logistic Regression cho phân loại
+Đồ thị tính toán của Logistic Regression
+Huấn luyện mô hình với Stochastic Gradient Descent
+Tính đạo hàm tự động trong PyTorch
+API của PyTorch
+Huấn luyện mô hình Logistic Regression trong PyTorch
+Chuẩn hóa đặc trưng
+
+Tổng quan về huấn luyện mạng nơ-ron đa tầng
+Hồi quy Logistic cho nhiều lớp
+Mạng nơ-ron đa tầng
+Huấn luyện mạng nơ-ron đa tầng trong PyTorch
+Định nghĩa bộ tải dữ liệu hiệu quả
+Mạng nơ-ron đa tầng cho hồi quy
+Tăng tốc huấn luyện mô hình bằng GPU
+
+Tổ chức mã nguồn với PyTorch Lightning
+Tổ chức mã nguồn với Lightning
+Huấn luyện mô hình Perceptron đa tầng sử dụng Lightning Trainer
+Tính toán các chỉ số một cách hiệu quả với TorchMetrics
+Làm cho mã nguồn có thể tái tạo lại
+Tổ chức Data Loader với Data Modules
+Lợi ích của việc ghi lại quá trình huấn luyện mô hình
+Đánh giá và sử dụng mô hình trên dữ liệu mới
+Thêm tính năng với Callbacks
+
+Mẹo & thủ thuật học sâu thiết yếu
+Lưu trữ điểm kiểm tra mô hình và dừng sớm
+Tốc độ học và Lịch trình tốc độ học
+Sử dụng các thuật toán tối ưu nâng cao
+Lựa chọn hàm kích hoạt
+Tự động hóa quá trình điều chỉnh siêu tham số
+Cải thiện hội tụ với Chuẩn hóa theo lô/batch
+Giảm quá khớp với Dropout
+Gỡ lỗi mạng nơ-ron sâu
+
+Ứng dụng học sâu trong thị giác máy tính
+Làm việc với hình ảnh
+Hoạt động của mạng nơ-ron tích chập
+Kiến trúc mạng nơ-ron tích chập
+Huấn luyện mạng nơ-ron tích chập
+Cải thiện dự đoán với Data Augmentation
+Tận dụng mô hình đã huấn luyện sẵn với Transfer Learning
+Sử dụng dữ liệu không nhãn với Self-Supervised
+
+Xử lý ngôn ngữ tự nhiên và các mô hình ngôn ngữ lớn
+Làm việc với dữ liệu văn bản
+Huấn luyện mô hình phân loại văn bản cơ sở
+Giới thiệu mạng nơ-ron hồi quy (RNN)
+Từ RNN đến kiến trúc Transformer
+Hiểu về Self-Attention
+Các mô hình ngôn ngữ lớn
+Mô hình ngôn ngữ lớn cho phân loại
+
+Chuỗi thời gian/time series trong PyTorch
+Mã hóa dữ liệu chuỗi thời gian cho học sâu
+Tính thời vụ và xu hướng
+Chuỗi thời gian dựa trên mô hình LSTM với PyTorch
+Chuỗi thời gian dựa trên mô hình CNN với PyTorch
+Dự đoán với Meta Prophet
+
+### THỊ GIÁC MÁY TÍNH ###################################
+
+ác yếu tố ảnh hưởng từ quá trình hình thành ảnh và video
+
+Phát hiện và nhận dạng đối tượng
+Hiểu nội dung video
+Phân đoạn ngữ nghĩa
+Phát hiện đối tượng
+Nhận dạng đối tượng
+
+Phát hiện và so khớp đặc trưng
+Điểm và tập các điểm
+Biên và viền
+Dò viền
+Đường thẳng và điểm hội tụ
+Phân đoạn ảnh
+Canh chỉnh và nối ảnh
+
+Phân tích chuyển động
+Chuyển động có tham số
+Chuyển động luồng quang học
+Chuyển động theo thời gian
+Cấu trúc chuyển động từ SLAM (Simultaneous Localization And Mapping)
+
+Độ sâu và tái tạo ảnh 3D
+Hình học epipolar
+Các phương pháp đánh giá độ sâu ảnh
+Các phương pháp tái tạo ảnh 3D
+
+Ứng dụng của thị giác máy tính
+Thị giác máy tính trong an ninh
+Thị giác máy tính trong y học
+Thị giác máy tính trong robotics
+Thị giác máy tính trong giao thông
+Thị giác máy tính trong IoT
+
+### KHAI PHÁ DỮ LIỆU VÀ ỨNG DỤNG##############################
+Pipeline của KPDL
+Mối liên hệ giữa KPDL với Dữ liệu lớn, Khoa học dữ liệu, và Khoa học máy tính
+Giới thiệu các ứng dụng của KPDL
+
+Chuẩn bị dữ liệu
+Thu thập dữ liệu
+Biểu diễn dữ liệu thô
+Thực hành
+
+Tiền xử lý dữ liệu
+Phân tích cấu trúc, thuộc tính
+Trích đặc trưng
+Số chiều của dữ liệu
+Các giải thuật giảm số chiều
+Thực hành
+
+Phân lớp
+Giới thiệu bài toán phân lớp
+Giải thuật Nearest Neighbor (kNN)
+Giải thuật Cây quyết định
+Giải thuật Support Vector Machine (SVM)
+Giải thuật mạng nơ-ron nhân tạo
+Suy luận thống kê
+Hồi qui tuyến tính
+Đánh giá mô hình
+Thực hành
+
+Phân cụm
+Giới thiệu bài toán phân cụm
+Giải thuật k-Mean
+Đánh giá mô hình
+Thực hành
+
+Luật kết hợp
+Giới thiệu bài toán và các khái niệm
+Phân tích Market-Basket
+Giải thuật Apriori
+FPT growth
+Phương pháp phân lớp kết hợp
+Thực hành
+
+Áp dụng thực tế
+Khai phá văn bản và web
+Phân tích ngữ nghĩa
+Phân tích thông tin các mạng xã hội
+Dự báo thông tin tài chính
+Dự báo lợi nhuận ngắn hạn
+Dự báo nhu cầu mua hàng
+
+### MACHINE LEARNING OPERATIONS (MLOPS)######################################
+Các quy trình trong MLOps
+Công cụ và kỹ thuật trong MLOps
+
+Xây dựng mô hình học máy/học sâu
+Lựa chọn mô hình phù hợp
+Thu thập và chuẩn bị dữ liệu
+Huấn luyện và đánh giá mô hình
+Tối ưu hóa mô hình
+
+Quản lý dữ liệu
+Thu thập dữ liệu
+Chuẩn bị dữ liệu
+Lưu trữ dữ liệu
+Theo dõi dữ liệu
+
+Xử lý sự cố và kiểm thử mô hình
+Xác định và giải quyết các vấn đề thường gặp trong mô hình học máy/học sâu
+Kiểm thử mô hình học máy/học sâu
+
+Triển khai mô hình lên web
+Các phương pháp triển khai mô hình học máy/học sâu
+Lựa chọn dịch vụ triển khai phù hợp
+Quản lý mô hình đã triển khai
+
+Học tiếp và cập nhật liên tục cho mô hình
+Các phương pháp học tiếp
+Cập nhật mô hình với dữ liệu mới
+Nâng cấp mô hình với các thuật toán mới
+
+### SEMANTIC WEB ##############################################
+Ontology và nền tảng xây dựng Web ngữ nghĩa
+Khái niệm ontology
+Khung mô tả dữ liệu RDF, RDFS
+Ngôn ngữ OWL
+Ontology và logic mô tả
+
+Ngôn ngữ SPARQL, SWRL
+Giới thiệu SPARQL và các ràng buộc dữ liệu
+Cú pháp và cấu trúc truy vấn SPARQL
+Các phép toán và điều kiện trên câu truy vấn
+Ngôn ngữ suy luận web ngữ nghĩa - SWRL
+
+Xây dựng hệ thống Web ngữ nghĩa
+Công cụ xây dựng Ontology
+Các bước xây dựng Ontology
+Một số công cụ xây dựng ứng dụng web ngữ nghĩa
+Tạo ứng dụng web ngữ nghĩa đơn giản
+
+### LARGE LANGUAGE MODEL (LLM)################################
+Kiến trúc và cơ chế hoạt động của LLM
+Cấu trúc của một mô hình ngôn ngữ lớn
+Mô hình Transformer và cơ chế tự sinh (self-attention) trong LLM
+
+Quá trình huấn luyện LLM
+Thu thập và tiền xử lý dữ liệu huấn luyện
+Phương pháp huấn luyện LLM
+
+Tinh chỉnh (fine-tuning) LLM
+Cách tinh chỉnh các tham số của một mô hình ngôn ngữ lớn
+Ứng dụng LLM cho các tác vụ cụ thể
+
+Ứng dụng web sử dụng LLM
+Sử dụng nền tảng Streamlit để xây dựng ứng dụng web dựa trên LLM
+Tích hợp LLM với LangChain và API OpenAI để phát triển ứng dụng web tiện ích
+
+Đánh giá mô hình ngôn ngữ lớn
+Các phương pháp đánh giá hiệu suất của LLM
+Đánh giá độ chính xác, độ tương đồng và độ tin cậy của LLM
+
+Thực hành xây dựng ứng dụng web sử dụng LLM
+Tiền xử lý dữ liệu và xây dựng giao diện người dùng
+Triển khai ứng dụng web trên nền tảng Streamlit
+
+Thực hành xây dựng chatbot sử dụng LLM
+Xây dựng cơ sở dữ liệu và giao diện người dùng chatbot
+Sử dụng LLM để tạo câu trả lời tự động cho chatbot
+
+Thực hành tương tác với tệp PDF và tóm tắt trang web dựa trên LLM
+Xử lý tệp PDF và trích xuất thông tin sử dụng LLM
+Tóm tắt nội dung trang web bằng LLM
+
+Thực hành tạo ra văn bản tự động sử dụng LLM
+Tạo văn bản tự động sử dụng LLM và các kỹ thuật tạo văn bản
+Đánh giá và cải thiện chất lượng văn bản tự động
+
+### NATURAL LANGUAGE PROCESSING###########################################
+Tổng quan về xử lý ngôn ngữ tự nhiên
+Kiến thức cơ bản về xử lý ngôn ngữ tự nhiên
+Các mức độ phân tích ngôn ngữ
+Các cách tiếp cận chính trong xử lý ngôn ngữ tự nhiên
+
+Mô hình ngôn ngữ N-gram
+Mô hình ngôn ngữ N-gram
+Ước lượng tham số và làm mịn
+Đánh giá mô hình ngôn ngữ
+
+Các phương pháp phân tích từ, từ loại
+Khái niệm
+Mô hình Markov ẩn
+Giải thuật Viterbi
+
+Phân tích cú pháp
+Văn phạm và cấu trúc câu
+Phân tích từ trên xuống
+Phân tích từ dưới lên
+Mô hình automat hữu hạn và xử lý hình vị
+
+Phân tích ngữ nghĩa
+Hệ thống tri thức ngữ nghĩa từ vựng WordNet
+Khử mơ hồ nghĩa của từ
+Ngữ nghĩa câu
+Ngữ nghĩa văn bản
+Rút trích thông tin
+
+Deep Learning for Natural Language Processing
+Word Embedding
+Recurrent Neural Networks and Language Models
+Transformer Networks and CNNs
+NLP applications using Deep Learning: Text classification, Semantic analysis, Machine translation, Information extraction
+
+Quy trình xây dựng một đề án Khoa học dữ liệu
+Khoa học dữ liệu, học máy và thống kê học
+Sơ lược về dữ liệu
+
+Thu thập và chuẩn bị dữ liệu
+Thu thập dữ liệu
+Tiền xử lý dữ liệu
+Khảo sát và trực quan hóa dữ liệu
+Chuẩn bị dữ liệu
+Thu thập, tiền xử lý dữ liệu với Python
+
+Mô hình thống kê và học máy
+Khái quát về học máy
+Mô hình hồi quy
+Mô hình phân lớp
+Học không giám sát
+Triển khai và đánh giá bằng thực nghiệm
+
+Một số chủ đề nâng cao
+Hệ thống khuyến nghị
+Kỹ thuật học sâu trong khoa học dữ liệu
+Xử lý ngôn ngữ tự nhiên
+Phân tích, xử lý dữ liệu đồ thị

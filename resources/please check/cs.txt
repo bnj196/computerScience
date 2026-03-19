@@ -1,0 +1,431 @@
+# — LỘ TRÌNH HỆ THỐNG HỌC TẬP AI & DATA SCIENCE (THEO TRÌNH TỰ LOGIC)
+
+## PHẦN 1: NỀN TẢNG TOÁN HỌC VÀ LOGIC
+1. Toán học cơ bản
+   - Calculus (Giải tích): đạo hàm, tích phân, chuỗi
+   - Đại số tuyến tính: vector, ma trận, không gian vector, eigenvalues
+   - Xác suất & thống kê: phân phối, kỳ vọng, phương sai, kiểm định giả thuyết
+   - Thống kê mô tả & suy luận
+   → Tài liệu: Super-cheatsheet-mathematics, Calculus cheat sheets, Linear Algebra in 4 pages, Probability & Statistics cheat sheets
+
+2. Logic toán học
+   - Mệnh đề, vị từ, suy luận logic
+   - Mô hình logic trong AI
+   → Tài liệu: cheatsheet-logic-models
+
+## PHẦN 2: LẬP TRÌNH & CÔNG CỤ PHÁT TRIỂN
+3. Ngôn ngữ lập trình C++
+   - Cú pháp cơ bản, thư viện chuẩn
+   - Lập trình hướng đối tượng (OOP)
+   → Tài liệu: C++ Reference Card, C++ OOP Reference Card
+
+
+4. Ngôn ngữ lập trình Python (trọng tâm cho Data Science)
+   - Cấu trúc dữ liệu cơ bản: list, tuple, set, dict
+   - Lập trình cơ bản & hướng đối tượng
+   - Thư viện khoa học: NumPy, Pandas, Matplotlib, Scikit-learn
+   → Tài liệu: Python for Beginners, Python cheatsheets, Numpy/Pandas/Matplotlib/Scikit-Learn cheatsheets
+
+5. Quản lý mã nguồn
+   - Git: commit, branch, merge, remote
+   → Tài liệu: Git-cheat-sheet
+
+## PHẦN 3: KIẾN TRÚC MÁY TÍNH & CƠ SỞ LÝ THUYẾT
+6. Kiến trúc máy tính
+   - Tổ chức máy tính, bộ nhớ, CPU, I/O
+   → Tài liệu: Computer organisation cheatsheet
+
+7. Cấu trúc dữ liệu & độ phức tạp
+   - Các loại cấu trúc: mảng, danh sách liên kết, cây, đồ thị, hash table
+   - Phân tích độ phức tạp thời gian & không gian (Big-O)
+   → Tài liệu: Classification of Data structures, Complexity, Data structures
+
+8. Lý thuyết tính toán
+   a. Automata theory
+      - Máy hữu hạn, ngữ pháp phi ngữ cảnh, máy Turing
+      → Tài liệu: Automata cheatsheet, Context-Free Grammar cheatsheet
+   b. Complexity & Computability theory
+      - Lớp P, NP, NP-complete, bài toán không thể quyết định
+      → Tài liệu: Complexity Theory Cheat Sheet, Computability Theory Cheat Sheet
+
+## PHẦN 4: XỬ LÝ DỮ LIỆU & CƠ SỞ DỮ LIỆU
+9. SQL – Truy vấn dữ liệu quan hệ
+   - Câu lệnh SELECT, JOIN, GROUP BY, subquery
+   - Thứ tự thực thi truy vấn
+   → Tài liệu: SQL-basics-cheat-sheet, SQL joins-cheat-sheet, SQL query execution order
+
+10. Làm sạch & chuẩn bị dữ liệu
+    - Xử lý missing values, outliers, chuẩn hóa, mã hóa
+    - Kỹ thuật feature engineering & lựa chọn đặc trưng
+    - Kiểm định thống kê
+    → Tài liệu: Data-cleaning-checklist, Feature engineering, Feature-selection-methods, Hypothesis-testing-cheatsheet
+
+11. Trực quan hóa dữ liệu
+    - Nguyên tắc thiết kế biểu đồ
+    - Lựa chọn loại biểu đồ phù hợp
+    - Công cụ: Matplotlib, Seaborn (ngầm hiểu qua Python)
+    → Tài liệu: Core principles of Data Visualization, Visual Vocabulary, The chart chooser
+
+## PHẦN 5: TRÍ TUỆ NHÂN TẠO & HỌC MÁY
+12. Giới thiệu AI
+    - Không gian trạng thái, mô hình bài toán, biến trong AI
+    → Tài liệu: cheatsheet-states-models, cheatsheet-variables-models
+
+13. Học máy (Machine Learning)
+    a. Quy trình ML: thu thập → tiền xử lý → huấn luyện → đánh giá → triển khai
+    b. Các nhóm thuật toán:
+       - Supervised: hồi quy, phân lớp
+       - Unsupervised: clustering, dimensionality reduction
+       - Ensemble methods
+    c. So sánh & lựa chọn thuật toán
+    d. Độ phức tạp tính toán của các mô hình
+    e. Giải thích mô hình (Explainability) & MLOps
+    → Tài liệu: Machine learning process, Machine-learning-map, super-cheatsheet-machine-learning, Comparison of ML algorithms (1–5)
+
+14. Đánh giá mô hình học máy
+    - Các chỉ số: accuracy, precision, recall, F1, ROC-AUC, MSE, MAE, R²
+    - Kỹ thuật cross-validation
+    → Tài liệu: Metrics-machine-learning, Performance-measure-machine-learning
+
+15. Học sâu (Deep Learning)
+    - Mạng neural cơ bản: MLP cho phân lớp & hồi quy
+    - Hàm kích hoạt: ReLU, sigmoid, tanh, softmax
+    - Kiến trúc mạng: CNN, RNN, Transformer (ngầm qua LLM)
+    - Giới thiệu Large Language Models (LLMs)
+    → Tài liệu: super-cheatsheet-deep-learning, Large Language Models cheatsheet, main types of neural networks, Activation Functions
+
+16. Học tăng cường (Reinforcement Learning)
+    - Môi trường, agent, reward, policy
+    - Q-learning, policy gradient
+    → Tài liệu: Reinforcement learning cheatsheet 1 & 2
+
+17. Chuỗi thời gian (Time Series)
+    - Đặc điểm dữ liệu chuỗi thời gian
+    - Mô hình: ARIMA, Exponential Smoothing, LSTM
+    → Tài liệu: Time-series-cheat-sheet
+
+## GHI CHÚ:
+- Thứ tự học nên tuân theo: Toán → Lập trình → Cấu trúc dữ liệu → Xử lý dữ liệu → ML → DL/RL.
+- Các "cheatsheet" là công cụ ôn tập nhanh, không thay thế việc thực hành.
+- Kết hợp học lý thuyết với dự án thực tế (Kaggle, GitHub).
+
+
+
+A. CHUYÊN MÔN CỨNG (có thể viết code, đọc paper, review PR)
+1. Core AI/ML
+Supervised/unsupervised learning, bias-variance, cross-validation, metric selection
+Linear/logistic regression, tree models, ensemble (RF, GBDT, XGBoost, LightGBM, CatBoost)
+Clustering: k-means, DBSCAN, hierarchical, spectral
+Dimensionality reduction: PCA, t-SNE, UMAP, autoencoder
+Bayesian networks, HMM, CRF, Gaussian processes
+MLP, CNN, RNN/LSTM/GRU, seq2seq, attention, Transformer, BERT/GPT family
+Optimisers: SGD, Momentum, AdaGrad, RMSProp, Adam, AdamW, LAMB, Lookahead
+Regularisation: L1/L2, dropout, BN, LN, GN, early-stopping, data aug
+Loss functions: CE, focal, triplet, contrastive, KL, Wasserstein, custom
+Hyper-param search: grid, random, Bayesian, Optuna, Ray Tune
+Explainability: SHAP, LIME, permutation importance, integrated gradients, Grad-CAM
+Model monitoring: drift, PSI, KL-div, concept vs data drift, retraining triggers
+2. Deep-Learning nâng cao
+ResNet, DenseNet, EfficientNet, Vision-Transformer, Swin, ConvNeXt
+Object det: YOLOv5-8, SSD, RetinaNet, Faster-RCNN, DETR
+Segmentation: U-Net, Mask-RCNN, DeepLab, SAM
+Generative: VAE, GAN (DCGAN, StyleGAN), diffusion (DDPM, DDIM, stable-diffusion)
+LLM pre-training: causal & masked LM, next-token prediction, rotary PE, ALiBi
+Fine-tuning: full, adapter, LoRA, QLoRA, prefix/p-tuning, prompt-tuning
+RLHF: reward model, PPO, proximal policy, KL-penalty, rejection sampling
+Retrieval-Augmented Generation: dense (DPR), sparse (BM25), hybrid, ColBERT, Chroma, FAISS, Pinecone
+Quantisation: INT8, INT4, GPTQ, bitsandbytes; Pruning: magnitude, movement, structured
+Distillation: teacher-student, TinyBERT, MiniLM
+On-device: TensorRT, CoreML, TFLite, ONNX, Edge-TPU, TinyML (uTensor)
+3. Reinforcement Learning
+MDP, policy/value iteration, Q-learning, SARSA, DQN, Double-DQN, Dueling-DQN
+Policy gradient, REINFORCE, actor-critic, A2C/A3C, PPO, TRPO
+Model-based: Dyna-Q, MBRL, Dreamer; Multi-armed bandit, Thompson sampling
+Deep RL: SAC, TD3, IMPALA, R2D2; RLlib, Stable-Baselines3
+4. MLOps & Pipeline
+Environment: conda, poetry, docker, docker-compose, multi-arch build
+Workflow: MLflow, Weights&Biases, ClearML, Neptune
+Orchestration: Airflow, Prefect, Dagster, Kubeflow Pipelines
+Versioning: DVC, lakeFS, Delta Lake, Iceberg
+CI/CD: GitHub Actions, GitLab CI, trunk-based, feature flags, TDD (pytest)
+Container registry & scan: Harbor, Clair, Trivy
+Model registry: MLflow, SageMaker Model Registry, Vertex AI
+Serving: REST (FastAPI), gRPC, GraphQL, batch (Spark), streaming (Flink, Kafka)
+Real-time: TensorRT-LLM, vLLM, Triton, Ray Serve, BentoML
+A/B & canary: Evidently, Statsig, LaunchDarkly
+GPU utilisation: MIG, mixed-precision, gradient checkpointing, DeepSpeed, FairScale
+5. Data engineering at scale
+SQL deep: window functions, CTE, indexing, query plan, vacuum/analyse
+NoSQL: MongoDB, Cassandra, Dynamo; wide-column, document, key-value trade-off
+Lakehouse: Parquet, ORC, Avro, schema evolution, partitioning, bucketing, z-order
+Batch: Spark (RDD, DataFrame, SQL), Catalyst optimiser, adaptive query execution
+Streaming: Kafka, Kafka Streams, ksqlDB, Spark Structured Streaming, Flink
+ELT vs ETL, dbt-core, Airbyte, Fivetran; data contract, Great Expectations, Soda
+Feature store: Feast, Tecton, Hopsworks; online vs offline consistency
+6. Cloud & Infra
+Compute: EC2, ECS, EKS, GKE, AKS, auto-scaling, spot vs on-demand, savings plan
+Serverless: Lambda, Cloud Functions, Fargate, cold-start mitigation
+Storage: S3, GCS, lifecycle, versioning, transfer acceleration
+Networking: VPC, subnet, NAT, peering, VPN, Direct-Connect, CDN, latency optimisation
+IaC: Terraform, Pulumi, CloudFormation, Terragrunt, drift detection
+IAM: least-privilege, RBAC, ABAC, OIDC, STS, service mesh (Istio, Linkerd)
+Observability: Prometheus, Grafana, Loki, Tempo, OpenTelemetry, Jaeger, Alertmanager
+Cost: CUDOS, AWS Cost Explorer, spot-instance advisor, spot-ocean
+7. Security & Privacy
+OWASP Top-10, SQL-i, XSS, CSRF, JWT hardening, rate-limit, WAF, CSP
+Secret: KMS, Secrets Manager, Vault, SSM Parameter Store, sealed-secrets
+Supply-chain: SBOM, sigstore/cosign, in-toto, SLSA, dependency-scan
+Model attack: adversarial examples, model inversion, membership inference, poisoning
+Privacy: differential privacy (ε-δ), federated learning, secure aggregation, homomorphic intro
+Compliance: PDPA, GDPR, HIPAA, SOC-2, ISO-27001, NIST AI-RMF
+Pen-test: nmap, metasploit, burp, zap, kali, OSWE-style review
+8. Performance & Hardware
+CPU: cache-friendly, SIMD (AVX, SSE), numa pinning, hyper-threading
+GPU: CUDA core, SM, warp, shared-mem, coalesced, occupancy calculator
+Profiling: nvprof, nsight, nvtop, py-spy, perf, flamegraph, Intel VTune
+Compiler: Torch-TensorRT, XLA, TVM, Glow, ONNX-runtime, OpenVINO
+Quantisation HW: INT8 tensor-core, DP4A; mixed-precision training (FP16+FP32)
+Edge: Jetson (ARM Cortex + GPU), NPU (Rockchip, Kirin), TPU-Edge, Movidius
+B. KINH DOANH & SẢN PHẨM
+Lean Canvas, Value Prop Canvas, JTBD, 5-whys root-cause
+Product-market-fit, Sean Ellis test, cohort retention, magic-number
+OKR vs KPI, North-Star metric, OMTM, pirate metrics (AARRR)
+Pricing: cost+, value-based, tiered, usage-based, PAYG, seat, token-based
+Unit-economics: CAC, LTV, payback, churn, upsell, expansion revenue, gross-margin
+Go-to-market: ICP, TAM-SAM-SOM, bottom-up vs top-down, PLG, sales-led, channel
+Growth: A/B, multi-variate, funnel, referral loop, network effects, SEO/SEM, ASO
+Business models: SaaS, API-first, marketplace, transaction take-rate, licencing, managed-service
+Revenue recognition, deferred revenue, booking vs billings, renewals, net-revenue-retention
+Fundraising: SAFE, convertible note, KISS, priced-round, preferred shares, liquidation pref, participation, ESOP pool, vesting cliff, acceleration
+Cap-table: pre-money, post-money, fully-diluted, ESOP refresh, anti-dilution (weighted, full-ratchet), drag-along, tag-along, ROFR, co-sale
+Due-diligence: tech-dd, code audit, infra review, security questionnaire, open-source licence check
+Grant/venture debt/SEEDS/ESG green loan, R&D tax incentive (Singapore IRAS)
+C. QUẢN LÝ & LÃNH ĐẠO
+Hiring: top-grading, STAR interview, culture-add vs culture-fit, referral program
+Compensation: total-rewards, equity vs cash trade-off, benchmark (Radford, Option Impact)
+Performance: 360-review, continuous feedback, stack-ranking vs growth-mindset, PIP
+Retention: career-lattice, mentorship, stay-interview, burnout metrics, eNPS
+Communication: SCQA, pyramid principle, Amazon 6-pager, OKR check-in, all-hands, AMA
+Decision: RACI, RAPID, SPADE, disagree-and-commit, two-way-door vs one-way-door
+Crisis: incident-command system, blameless post-mortem, 5-why, corrective vs preventive
+Delegation: task-relevant-maturity, situational-leadership, empowerment vs abdication
+Culture: core-values, rituals, onboarding boot-camp, culture-handbook, culture-interview scorecard
+D. PHÁP LÝ & TUÂN THỦ
+Singapore: Companies Act, PDPA 2012, Computer Misuse Act, Copyright Act (2021) software/object-code
+Contract: MSA, SOW, SLA, indemnity, limitation-of-liability, force-majeure, governing-law, arbitration (SIAC)
+Employment: MOM guidelines, EP/SPass quota, retrenchment benefit, non-compete enforceability
+IP: patent vs trade-secret, provisional application, PCT route, first-to-file, prior-art search, claim-drafting
+Open-source: GPL, AGPL, LGPL, Apache-2.0, MIT, BSD, SSPL, compliance checklist, attribution
+Data: cross-border transfer, adequacy decision, SCC, BCR, data-localisation (Vietnam, India, China)
+AI-regulation: EU AI-Act risk-level, China algorithm filing, US NIST framework, Singapore Model AI Governance Framework (2nd ed), Veritas guidelines
+Cyber-security: MAS TRM, ABS guidelines, SOC-2 Type-2, ISO-27001, CSA Cyber-Trust mark
+Consumer protection: unfair-practices, cooling-off, auto-renewal disclosure, dark-pattern ban
+E. TÀI CHÍNH & KẾ TOÁN
+Financial statements: balance-sheet, P&L, cash-flow (direct vs indirect), notes, auditor opinion
+Ratio: gross-margin, EBITDA margin, burn-rate, runway, current-ratio, quick-ratio, DSO, DPO
+Budgeting: zero-based, top-down vs bottom-up, rolling-forecast, variance analysis
+Treasury: FX hedge, forward vs option, multi-currency account, sweep facility, money-market fund
+Tax: corporate tax rate, start-up tax exemption (SUTE), partial exemption, GST registration, transfer-pricing, withholding tax on royalties
+Grant: ESG Enterprise Development Grant, Productivity Solutions Grant, Digital Leaders Programme, IMDA Spark, T-UP (A*STAR)
+Venture debt: warrant coverage, covenants, MAC clause, grace period
+Exit: trade-sale, IPO (Catalist vs Mainboard), SPAC, secondary share sale, management buy-out, liquidation preference waterfall
+F. TRUYỀN THÔNG & PITCH
+Story arc: problem-solution-impact, hero-journey, before-after-bridge, 10-slide deck (Sequoia)
+Pitch delivery: 30-second elevator, 3-min lightning, 7-min demo-day, 20-min VC-partner meeting
+Q&A: competition, defensibility, go-to-market, unit-economics, use-of-funds, hiring-plan, risk-mitigation
+Demo: live vs video, sandbox dataset, latency meter, cost-per-query, ethical-scorecard
+PR: press-release template, embargo, exclusivity, media-kit, crisis-statement, social-listening
+Investor updates: monthly email, KPI dashboard, burn-multiple, ARR bridge, asks (intro, talent, customer)
+
+
+
+CS1010 / CS1010A / CS1010E / CS1010S / CS1010X / CS1101S – Programming Methodology  
+→ Lập trình cơ bản (Python/Java/JS), nền tảng cho mọi ngành CS.
+
+CS1231 / CS1231S – Discrete Structures  
+→ Toán rời rạc: logic, tập hợp, đồ thị – nền tảng lý thuyết CS.
+
+CS2030 / CS2030S – Programming Methodology II  
+→ Lập trình hướng đối tượng và kỹ thuật nâng cao.
+
+CS2040 / CS2040C / CS2040S – Data Structures and Algorithms  
+→ Cấu trúc dữ liệu và thuật toán – cốt lõi của khoa học máy tính.
+
+CS2100 – Computer Organisation  
+→ Kiến trúc máy tính: CPU, bộ nhớ, I/O.
+
+CS2102 – Database Systems  
+→ Thiết kế và truy vấn cơ sở dữ liệu quan hệ (SQL).
+
+CS2103 / CS2103T – Software Engineering  
+→ Phát triển phần mềm theo quy trình, quản lý dự án.
+
+CS2104 – Programming Language Concepts  
+→ Nguyên lý ngôn ngữ lập trình: cú pháp, ngữ nghĩa, biên dịch.
+
+CS2105 – Introduction to Computer Networks  
+→ Giao thức mạng (TCP/IP, HTTP), mô hình OSI.
+
+CS2106 – Introduction to Operating Systems  
+→ Hệ điều hành: tiến trình, bộ nhớ, hệ thống file.
+
+CS2107 – Introduction to Information Security  
+→ An ninh thông tin cơ bản: mã hóa, xác thực, tấn công mạng.
+
+
+1. AI / ML CỐT LÕI
+Copy
+CS3243  Introduction to Artificial Intelligence
+CS3244  Machine Learning
+CS3263  Foundations of Artificial Intelligence
+CS3264  Foundations of Machine Learning
+CS4246  AI Planning & Decision Making
+CS4248  Natural Language Processing
+CS4243  Computer Vision & Pattern Recognition
+CS5242  Neural Networks & Deep Learning
+CS5339  Theory & Algorithms for ML
+CS5340  Uncertainty Modelling in AI
+BT4240  Machine Learning for Predictive Data Analytics
+BT5151  Advanced Analytics & Machine Learning
+BT5153  Applied Machine Learning for Business Analytics
+2. DEEP-LEARNING & GENERATIVE AI
+Copy
+CS5242  Neural Networks & Deep Learning
+CS5246  Text Mining (LLM & transformer applications)
+CS5260  Neural Networks & Deep Learning II
+CS5284  Graph Machine Learning
+IS4401  Generative AI & Business Applications
+BT4014  Analytics-Driven Design of Adaptive Systems
+3. MLOps – PRODUCTION PIPELINE
+Copy
+BT4301  Business Analytics Solutions Development & Deployment
+IS4301  Agile IT with DevOps
+CS5223  Distributed Systems
+CS5224  Cloud Computing
+CS4225  Big Data Systems for Data Science
+CS5425  Big Data Systems for Data Science
+CS5250  Advanced Operating Systems
+BT4221  Advanced Analytics with Big Data Technologies
+4. DATA ENGINEERING & STORAGE
+Copy
+CS2102  Database Systems
+CS3223  Database Systems Implementation
+CS4221  Database Applications Design & Tuning
+CS5421  Database Applications Design & Tuning
+CS5110  Data Management & Warehousing
+BT2102  Data Management & Visualisation
+IS3107  Data Engineering
+BT5126  Hands-on with Business Analytics
+5. SECURITY, PRIVACY, ETHICS
+Copy
+CS2107  Introduction to Information Security
+CS3235  Computer Security
+CS4238  Computer Security Practice
+CS4239  Software Security
+CS5231  Systems Security
+CS5321  Network Security
+CS5322  Database Security
+IS1108  Digital & AI Ethics
+IS4246  Smart Systems & AI Governance
+IS5010  AI Ethics & Governance
+IS4231  Information Security Management
+IS4233  Legal Aspects of Information Technology
+IS4234  Governance, Regulation & Compliance Technology
+IFS4205  Information Security Capstone Project
+CS3268  Responsible AI: from Algorithms to Impact
+6. HIGH-PERFORMANCE & EDGE AI
+Copy
+CS3210  Parallel Computing
+CS3211  Parallel & Concurrent Programming
+CS4223  Multi-core Architectures
+CS4234  Optimisation Algorithms
+CS5234  Algorithms at Scale
+CS5250  Advanced Operating Systems
+CS5272  Embedded Software Design
+CG2271  Real-Time Operating Systems
+7. SOFTWARE & SYSTEMS DESIGN
+Copy
+CS2103  Software Engineering
+CS2103T  Software Engineering (with communication)
+CS3213  Foundations of Software Engineering
+CS3217  Software Engineering on Modern Application Platforms
+CS3281  Thematic Systems Project I
+CS3282  Thematic Systems Project II
+CS4211  Formal Methods for Software Engineering
+CS4218  Software Testing
+CS5232  Formal Specification & Design Techniques
+CS5233  Simulation & Modelling Techniques
+8. BUSINESS STRATEGY & ENTREPRENEURSHIP
+Copy
+IS3251  Principles of Technology Entrepreneurship
+IS3103  Digital Transformation & Leadership Communication
+IS5002  Digital Transformation
+IS5003  Platform Design & Economy
+IS3240  Digital Platform Strategy & Architecture
+IS2238  Economics of IT & AI
+IS4261  Designing AI-driven Business Innovations
+IS5116  Digital Entrepreneurship
+IS4262  Digital Product Management
+IS3107  Data Engineering (business-value lens)
+BT1101  Introduction to Business Analytics
+BT2101  Econometrics Modelling for Business Analytics
+9. PRODUCT MANAGEMENT & UX
+Copy
+CS3240  Interaction Design
+CS3249  User Interface Development
+CS4249  Phenomena & Theories of HCI
+CS4240  Interaction Design for Virtual & Augmented Reality
+IS4262  Digital Product Management
+CS2101  Effective Communication for Computing Professionals
+BT4014  Analytics-Driven Design of Adaptive Systems
+10. PROJECT & TEAM LEADERSHIP
+Copy
+IS4100  IT Project Management
+IS4301  Agile IT with DevOps
+CP3201  Industry Seminar
+IT2900  Technical Management & Leadership
+CS2103T  Software Engineering (team project + writing)
+CS3281/3282 Thematic Systems Project (year-long, multi-disciplinary)
+BT4103  Business Analytics Capstone Project
+IS4108  AI Solutioning Capstone Project
+CG4002  Computer Engineering Capstone Project (hardware + AI optional)
+11. ANALYTICS & FINANCE-TECH
+Copy
+BT4013  Analytics for Capital Market Trading & Investment
+BT4016  Risk Analytics for Financial Services
+BT4012  Fraud Analytics
+BT4221  Advanced Analytics with Big Data Technologies
+IS4226  Systematic Trading Strategies & Systems
+IS4228  Information Technologies in Financial Services
+FT5001–FT5012  Full fintech elective suite (Blockchain, Algo-Trading, Risk, Compliance)
+BT4241  Causal Impact Analytics for Business Applications
+12. CLOUD & NETWORKING
+Copy
+CS3103  Computer Networks Practice
+CS4226  Internet Architecture
+CS5229  Advanced Computer Networks
+CS6204  Advanced Topics in Networking
+CS4222  Wireless Networking
+CS5422  Wireless Networking
+CS5239  Computer System Performance Analysis
+13. RESEARCH & PAPER-READING
+Copy
+CS2309  CS Research Methodology
+CS6206  Advanced Topics in Human-Computer Interaction
+CS6207  Advanced Natural Language Processing
+CS6208  Advanced Topics in Artificial Intelligence
+CS6216  Advanced Topics in Machine Learning
+IS6000  Topics in IS & Analytics Research (reading seminar)
+14. COMMUNICATION & PITCH
+Copy
+CS2101  Effective Communication for Computing Professionals
+IS3103  Digital Transformation & Leadership Communication
+CP3201  Industry Seminar (pitch to executives)
+IS4262  Digital Product Management (demo-day style)
+BT4103  Business Analytics Capstone (public showcase)
+15. CAPSTONE / THESIS CHỌN 1
+Copy
+BT4103  Business Analytics Capstone Project (8 MC)  – AI product to market
+IS4108  AI Solutioning Capstone Project (8 MC)       – full-stack AI system
+CG4002  Computer Engineering Capstone (8 MC)        – edge/embedded AI
+CS3281+3282 Thematic Systems Project I+II (8 MC)   – research-to-prototype

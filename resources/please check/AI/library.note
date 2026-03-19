@@ -1,0 +1,337 @@
+# LÝ THUYẾT CẦN HỌC – PHẦN MACHINE LEARNING (ML)
+# Mục tiêu: Hiểu đủ để TỰ CODE, TỰ CHỌN THUẬT TOÁN, TỰ ĐÁNH GIÁ KẾT QUẢ
+
+## 1. HỌC CÓ GIÁM SÁT (Supervised Learning)
+
+### Phân loại (Classification)
+- Mục tiêu: Dự đoán nhãn rời rạc (ví dụ: spam/không spam, bệnh/khỏe)
+- Cần hiểu:
+  • K-Nearest Neighbors (KNN): 
+    - Dựa trên khoảng cách (Euclidean, Cosine)
+    - Nhạy với nhiễu và đặc trưng không chuẩn hóa
+  • Decision Trees:
+    - Chia dữ liệu theo ngưỡng đặc trưng
+    - Dễ hiểu, dễ giải thích, nhưng dễ overfit
+  • Support Vector Machines (SVM):
+    - Tìm siêu phẳng phân cách tối ưu
+    - Dùng kernel (RBF, linear) khi dữ liệu không tuyến tính
+  • Artificial Neural Networks (ANN):
+    - Mạng MLP cơ bản: input → hidden layer → output
+    - Dùng backpropagation + gradient descent để học
+
+### Hồi quy (Regression)
+- Mục tiêu: Dự đoán giá trị liên tục (giá nhà, điểm số, doanh thu)
+- Cần hiểu:
+  • Linear Regression:
+    - Mô hình tuyến tính: y = w*x + b
+    - Tối ưu bằng MSE loss + gradient descent
+  • Non-linear Regression:
+    - Dùng đa thức, spline, hoặc ANN để bắt xu hướng cong
+
+### Đánh giá mô hình (Model Evaluation)
+- Phân loại: accuracy, precision, recall, F1-score, confusion matrix, ROC-AUC
+- Hồi quy: MAE, MSE, RMSE, R²
+- Kỹ thuật: train/validation/test split, k-fold cross-validation
+
+## 2. HỌC KHÔNG GIÁM SÁT (Unsupervised Learning)
+
+### Mục tiêu: Tìm cấu trúc ẩn trong dữ liệu không có nhãn
+
+- Similarity Measures:
+  • Euclidean distance, Cosine similarity, Jaccard index
+  → Dùng để đo độ “gần” giữa các điểm dữ liệu
+
+- K-Means Clustering:
+  • Chia dữ liệu thành K cụm dựa trên tâm cụm
+  • Nhạy với khởi tạo và số cụm K
+  • Dùng inertia (within-cluster sum of squares) để chọn K
+
+- Hierarchical Clustering:
+  • Xây dựng cây phân cụm (dendrogram)
+  • Có thể chọn ngưỡng cắt để xác định số cụm
+
+- Density-Based Clustering (DBSCAN):
+  • Phát hiện cụm có hình dạng bất kỳ
+  • Tự động loại nhiễu (outliers)
+  • Dựa trên mật độ (eps, min_samples)
+
+## 3. CÁC PHƯƠNG PHÁP HỌC NÂNG CAO (Hiểu khái niệm — không cần code sâu)
+
+- Học bán giám sát (Semi-Supervised Learning):
+  • Kết hợp dữ liệu có nhãn + không nhãn
+  • Dùng khi nhãn đắt (ví dụ: y tế)
+
+- Học củng cố (Reinforcement Learning):
+  • Agent học qua thử-sai để tối ưu phần thưởng
+  • Ứng dụng: game, robot, trading — nhưng không dùng trong ML thông thường
+
+- Học sâu (Deep Learning):
+  • Là mở rộng của ANN với nhiều lớp ẩn
+  • Cần nhiều dữ liệu + GPU
+  • Dùng khi dữ liệu phức tạp: ảnh, âm thanh, văn bản
+
+# ───────────────────────────────
+# GHI CHÚ:
+# - Không cần chứng minh toán — chỉ cần hiểu CƠ CHẾ & KHI NÀO DÙNG.
+# - Mọi thuật toán trên đều có sẵn trong scikit-learn hoặc PyTorch.
+# - Biết cách gọi hàm, chọn tham số, và đánh giá kết quả là đủ để làm project.
+
+
+
+
+## 4. DEEP LEARNING (DL)
+2
+2.1
+2.2
+2.3
+2.4
+2.5
+2.6
+Sử dụng Tensor với PyTorch
+Giới thiệu PyTorch
+Tensor
+Đại số tuyến tính
+Gỡ lỗi mã nguồn
+Cài đặt lại Perceptron với Tensor
+Đồ thị tính toán
+a, b	1.5	2
+3
+3.1
+3.2
+3.3
+3.4
+3.5
+3.6
+3.7
+Huấn luyện mô hình trong PyTorch
+Sử dụng Logistic Regression cho phân loại
+Đồ thị tính toán của Logistic Regression
+Huấn luyện mô hình với Stochastic Gradient Descent
+Tính đạo hàm tự động trong PyTorch
+API của PyTorch
+Huấn luyện mô hình Logistic Regression trong PyTorch
+Chuẩn hóa đặc trưng
+a, b, c	3	4
+4
+4.1
+4.2
+4.3
+4.4
+4.5
+4.6
+Tổng quan về huấn luyện mạng nơ-ron đa tầng
+Hồi quy Logistic cho nhiều lớp
+Mạng nơ-ron đa tầng
+Huấn luyện mạng nơ-ron đa tầng trong PyTorch
+Định nghĩa bộ tải dữ liệu hiệu quả
+Mạng nơ-ron đa tầng cho hồi quy
+Tăng tốc huấn luyện mô hình bằng GPU
+a, b, c	4.5	4
+5
+5.1
+5.2
+
+5.3
+5.4
+5.5
+5.6
+5.7
+5.8
+Tổ chức mã nguồn với PyTorch Lightning
+Tổ chức mã nguồn với Lightning
+Huấn luyện mô hình Perceptron đa tầng sử dụng Lightning Trainer
+Tính toán các chỉ số một cách hiệu quả với TorchMetrics
+Làm cho mã nguồn có thể tái tạo lại
+Tổ chức Data Loader với Data Modules
+Lợi ích của việc ghi lại quá trình huấn luyện mô hình
+Đánh giá và sử dụng mô hình trên dữ liệu mới
+Thêm tính năng với Callbacks
+b, c, d	4.5	4
+6
+6.1
+6.2
+6.3
+6.4
+6.5
+6.6
+6.7
+6.8
+Mẹo & thủ thuật học sâu thiết yếu
+Lưu trữ điểm kiểm tra mô hình và dừng sớm
+Tốc độ học và Lịch trình tốc độ học
+Sử dụng các thuật toán tối ưu nâng cao
+Lựa chọn hàm kích hoạt
+Tự động hóa quá trình điều chỉnh siêu tham số
+Cải thiện hội tụ với Chuẩn hóa theo lô/batch
+Giảm quá khớp với Dropout
+Gỡ lỗi mạng nơ-ron sâu
+d	3	2
+7
+7.1
+7.2
+7.3
+7.4
+7.5
+7.6
+7.7
+Ứng dụng học sâu trong thị giác máy tính
+Làm việc với hình ảnh
+Hoạt động của mạng nơ-ron tích chập
+Kiến trúc mạng nơ-ron tích chập
+Huấn luyện mạng nơ-ron tích chập
+Cải thiện dự đoán với Data Augmentation
+Tận dụng mô hình đã huấn luyện sẵn với Transfer Learning
+Sử dụng dữ liệu không nhãn với Self-Supervised
+c, e	4.5	4
+8
+8.1
+8.2
+8.3
+8.4
+8.5
+8.6
+8.7
+Xử lý ngôn ngữ tự nhiên và các mô hình ngôn ngữ lớn
+Làm việc với dữ liệu văn bản
+Huấn luyện mô hình phân loại văn bản cơ sở
+Giới thiệu mạng nơ-ron hồi quy (RNN)
+Từ RNN đến kiến trúc Transformer
+Hiểu về Self-Attention
+Các mô hình ngôn ngữ lớn
+Mô hình ngôn ngữ lớn cho phân loại
+c, e	4.5	4
+9
+9.1
+9.2
+9.3
+9.4
+9.5
+Chuỗi thời gian/time series trong PyTorch
+Mã hóa dữ liệu chuỗi thời gian cho học sâu
+Tính thời vụ và xu hướng
+Chuỗi thời gian dựa trên mô hình LSTM với PyTorch
+Chuỗi thời gian dựa trên mô hình CNN với PyTorch
+Dự đoán với Meta Prophet
+- Neural Network cơ bản:
+  • Perceptron → MLP (Multi-Layer Perceptron)
+  • Hàm kích hoạt: ReLU, sigmoid, tanh — khi nào dùng cái nào?
+  • Backpropagation + Stochastic Gradient Descent (SGD)
+
+- Regularization:
+  • Dropout: ngẫu nhiên tắt nơ-ron khi train → giảm overfit
+  • Batch Normalization: chuẩn hóa đầu vào mỗi lớp → hội tụ nhanh hơn
+  • Early stopping: dừng train khi validation loss không cải thiện
+
+- Framework:
+  • PyTorch Tensor: tạo, thao tác, gradient tự động (autograd)
+  • DataLoader, Dataset: nạp dữ liệu hiệu quả
+  • GPU acceleration: .to(device)
+
+## 5. COMPUTER VISION (CV)
+
+- Tiền xử lý ảnh:
+  • Đọc/ghi ảnh: OpenCV (cv2.imread), PIL
+  • Chuẩn hóa: resize, normalize pixel [0,1] hoặc [-1,1]
+
+- Convolutional Neural Networks (CNN):
+  • Conv2D: trích đặc trưng cục bộ
+  • Pooling: giảm kích thước (max pooling)
+  • Fully connected layer: phân loại
+
+- Transfer Learning:
+  • Dùng model pretrained (ResNet, EfficientNet) → freeze backbone → train lại head
+  • Hiệu quả khi dữ liệu ít (<1000 ảnh)
+
+- Object Detection:
+  • YOLO: dự đoán bounding box + class trong 1 lần
+  • Input: ảnh → Output: [x, y, w, h, class, confidence]
+
+## 6. NATURAL LANGUAGE PROCESSING (NLP)
+
+- Tiền xử lý văn bản:
+  • Tokenization: tách từ (word, subword)
+  • Padding & attention mask: chuẩn bị input cho model
+
+- Word Embedding:
+  • One-hot → Word2Vec/FastText → Contextual embedding (BERT)
+  • Vector càng gần → nghĩa càng giống
+
+- Transformer cơ bản:
+  • Self-Attention: trọng số phụ thuộc vào toàn câu
+  • Encoder-only (BERT): dùng cho phân loại, NER
+  • Encoder-Decoder (T5): dùng cho dịch máy, tóm tắt
+
+- Hugging Face:
+  • AutoTokenizer, AutoModel: load model + tokenizer 1 dòng
+  • Trainer API: huấn luyện chuẩn, có sẵn logging, eval
+
+## 7. LARGE LANGUAGE MODELS (LLMs) & PROMPT ENGINEERING
+
+- LLM là gì?
+  • Mô hình ngôn ngữ lớn (ChatGPT, Llama, Gemma): dự đoán từ tiếp theo
+  • Không cần train — chỉ cần gọi API hoặc chạy model opensource
+
+- RAG (Retrieval-Augmented Generation):
+  • Bước 1: Embedding truy vấn + tài liệu → lưu vào vector DB (Chroma, FAISS)
+  • Bước 2: Khi hỏi → tìm đoạn liên quan → đưa vào prompt → LLM trả lời
+
+- Prompt Engineering:
+  • Zero-shot: “Dịch sang tiếng Việt: Hello”
+  • Few-shot: đưa ví dụ mẫu trong prompt
+  • Chain-of-thought: “Hãy suy luận từng bước...”
+
+## 8. BIG DATA
+
+- Đặc trưng Big Data: 4V — Volume, Velocity, Variety, Veracity
+
+- HDFS:
+  • Lưu trữ phân tán: chia file thành block → lưu trên nhiều node
+  • Chịu lỗi: mỗi block có 3 bản sao
+
+- Spark:
+  • RDD → DataFrame (Spark SQL): xử lý dữ liệu có cấu trúc
+  • Lazy evaluation: tối ưu pipeline trước khi chạy
+  • PySpark: dùng DataFrame API như pandas nhưng chạy phân tán
+
+- Ứng dụng:
+  • ETL: trích xuất log → làm sạch → lưu vào data lake
+  • Feature engineering: tạo đặc trưng từ hành vi user
+
+## 9. SEMANTIC WEB
+
+- RDF (Resource Description Framework):
+  • Dữ liệu dạng triple: (chủ thể, vị từ, khách thể)
+  • Ví dụ: (Nguyễn Văn A, làm_việc_tại, FPT)
+
+- JSON-LD:
+  • Biểu diễn RDF trong JSON — dễ tích hợp web
+
+- SPARQL:
+  • Ngôn ngữ truy vấn cho RDF: “Tìm tất cả người làm việc tại FPT”
+
+- Ứng dụng:
+  • Knowledge Graph: tổ chức thông tin có cấu trúc → hỗ trợ chatbot, tìm kiếm thông minh
+
+## 10. MLOPS (Machine Learning Operations)
+
+- Model serialization:
+  • PyTorch: torch.save(model.state_dict(), "model.pth")
+  • ONNX: định dạng chuẩn để chạy model trên nhiều nền tảng
+
+- Deployment:
+  • FastAPI: tạo REST API cho model (input JSON → output prediction)
+  • Docker: đóng gói code + model + thư viện → chạy mọi máy
+
+- Monitoring:
+  • Data drift: phân phối đầu vào thay đổi (dùng Evidently AI)
+  • Model drift: hiệu suất giảm theo thời gian
+  • Retrain trigger: tự động huấn luyện lại khi drift vượt ngưỡng
+
+- Logging & Tracking:
+  • MLflow / Weights & Biases: ghi lại hyperparameter, metric, model version
+
+# ───────────────────────────────
+# GHI CHÚ CHUNG:
+# - Không cần nhớ công thức — chỉ cần hiểu CƠ CHẾ & GIỚI HẠN của từng công nghệ.
+# - Mọi khái niệm trên đều có thư viện hỗ trợ sẵn — nhiệm vụ của bạn là BIẾT CÁCH DÙNG.
+# - Lý thuyết chỉ để tránh sai lầm khi code (ví dụ: không chuẩn hóa → SVM chạy sai).

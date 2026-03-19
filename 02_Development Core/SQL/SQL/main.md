@@ -1,0 +1,1 @@
+# thiết kế cơ sở dl -> quản lsi dữ liệu -> bảo mất 

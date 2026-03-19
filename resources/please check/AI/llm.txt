@@ -1,0 +1,9 @@
+Mạng neural khổng lồ (thường dựa trên Transformer)
+Không lưu dữ liệu, mà mã hóa tri thức vào tham số (weights)
+
+Là kiến thức, khả năng suy luận, hiểu ngữ cảnh, tổng quát hóa.
+Được quyết định bởi:
+Dữ liệu huấn luyện (chất & lượng)
+Kiến trúc (Transformer, MoE, depth, width…)
+Quy trình huấn luyện (pretrain, SFT, RLHF…)
+→ Không thể "sửa" bằng prompt hay generate() nếu model không có.
